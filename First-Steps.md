@@ -4,7 +4,7 @@ You can connect via [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/l
 The Arduino firmware gets data like SQL, via serial to be communicated in a easier way. We will use Putty to **teach you how our Arduino sketch works**.
 
 # Loading Sketch
-In first place you have to mount the Arduino sketch located on "fimr\Console\" path. Compile it and upload them into Arduino MEGA. See this in [Arduino Official Site](https://www.arduino.cc/en/Guide/Windows)
+In first place you have to mount the Arduino sketch located on "firm\Console\" path. Compile it and upload them into Arduino MEGA. See this in [Arduino Official Site](https://www.arduino.cc/en/Guide/Windows)
 
 # Setting Up Putty
 The Arduino serial port usually is COM3, but if your computer has been chosen other you can change it easily.
