@@ -1,4 +1,4 @@
-# About Command
+## About Command
 It sets the specific global variable.
 
 ## Available Globals
