@@ -16,7 +16,7 @@ Obtains values of all analogic terminals.
 ### Sintax
 `ANALOG <GETALL>`
 ### Examples
-* ANALOG GETALL.
+* ANALOG GETALL
 ### String return
 * String in format *<name_terminal_1>,<value_terminal_1>|<name_terminal_2>,<value_terminal_2>| ... <name_terminal_n>,<value_terminal_n>*.
 * If MIN_ANALOG_PORT is set as 0 and MAX_ANALOG_PORT is set as 3 it will returns A0,(0 >= value <= 1023)|A1,(0 >= value <= 1023)|A2,(0 >= value <= 1023)|A3,(0 >= value <= 1023).
