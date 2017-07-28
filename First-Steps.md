@@ -1,4 +1,4 @@
-# Test purposes
+# Testing Via Serial
 You can connect via [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) and send Arduino commands directly. Of course, the sent commands can not be only from Unity 3D, it can be sent by Python or other language compatible with SerialPort.
 
 The Arduino firmware gets data like SQL, via serial to be communicated in a easier way. We will use Putty to **teach you how our Arduino sketch works**.
