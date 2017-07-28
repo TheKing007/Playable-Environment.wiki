@@ -1,5 +1,5 @@
 ## About Command
-It contains the basic operations to do with digital ports. You have to set a valid MIN_DIGITAL_PORT and MAX_DIGITA_PORT values before do all below. [See how to declare globals](https://github.com/TheKing007/Playable-Environment/wiki/SetGlobals).
+It contains the basic operations to do with digital ports. You have to set a valid MIN_DIGITAL_PORT and MAX_DIGITA_PORT values before. [See how to declare globals](https://github.com/TheKing007/Playable-Environment/wiki/SetGlobals).
 
 ## Available Sub Commands
 ### SET 
