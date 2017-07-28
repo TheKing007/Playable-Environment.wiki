@@ -32,4 +32,4 @@ Obtains the **HIGH** or **LOW** value of all digital terminals.
 ### String return
 * String in format *<name_terminal_1>,<value_terminal_1>|<name_terminal_2>,<value_terminal_2>| ... <name_terminal_n>,<value_terminal_n>*.
 * If MIN_DIGITAL_PORT is set as 22 and MAX_DIGITAL_PORT is set as 25 it will returns D22,(1 or 0)|D23,(1 or 0)|D24,(1 or 0)|D25,(1 or 0).
-* It does not matter the pinmode terminal values. You will get the current port state regadless if it is declared as INPUT or OUTPUT.
+* It does not matter the pinmode terminal values. You will get the current port state regardless if it is declared as INPUT or OUTPUT.
