@@ -18,3 +18,6 @@ If you want to set up the **Arduino MEGA 2560** configuration, you may write the
 * SETGLOBAL MAX_ANALOG_PORT 15
 * SETGLOBAL MIN_PWM_PORT 2
 * SETGLOBAL MAX_PWM_PORT 13
+
+# Next Step
+Getting [Digital](https://github.com/TheKing007/Playable-Environment/wiki/Digital) values.
