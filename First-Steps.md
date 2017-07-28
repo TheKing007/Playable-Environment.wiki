@@ -25,5 +25,5 @@ The Arduino serial port usually is COM3, but if your computer has been chosen ot
 
 [See how it must be.](https://drive.google.com/open?id=0BzmTv269mfaRMHVkUTFqNjdmcEU)
 
-## Next Step
+# Next Step
 Starting [SetGlobal](https://github.com/TheKing007/Playable-Environment/wiki/SetGlobal).
