@@ -1,5 +1,5 @@
 ## About Command
-It contains the basic operations to do with analogic ports. You have to set a valid MIN_ANALOG_PORT and MAX_ANALOG_PORT values before. [See how to declare globals](https://github.com/TheKing007/Playable-Environment/wiki/SetGlobals).
+It contains the basic operations to do with analogic ports. You have to set a valid MIN_ANALOG_PORT and MAX_ANALOG_PORT values before. [See how to declare globals](https://github.com/TheKing007/Playable-Environment/wiki/SetGlobal).
 
 ## Available Sub Commands
 ### GET
