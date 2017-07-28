@@ -2,6 +2,16 @@
 It contains the basic operations to do with digital ports. You have to set a valid MIN_DIGITAL_PORT and MAX_DIGITA_PORT values before. [See how to declare globals](https://github.com/TheKing007/Playable-Environment/wiki/SetGlobals).
 
 ## Available Sub Commands
+### PINMODE
+Set a terminal as **INPUT** or **OUTPUT**. 
+### Sintax
+`DIGITAL <PINMODE <port_number> <[INPUT|OUTPUT]>>`
+### Examples
+* DIGITAL PINMODE 22 INPUT
+* DIGITAL PINMODE 53 OUTPUT
+### String return
+This command does not return any data.
+***
 ### SET 
 Changes the **HIGH** or **LOW** value of a specific digital terminal.
 ### Sintax
