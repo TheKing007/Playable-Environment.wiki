@@ -11,6 +11,7 @@ Obtains the value of a specific analog terminal.
 * ANALOG GET 53.
 ### String return
 * A integer value between 0 and 1023.
+***
 ### GETALL
 Obtains values of all analogic terminals.
 ### Sintax
